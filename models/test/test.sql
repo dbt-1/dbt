@@ -1,1 +1,0 @@
-select * from meridian_raw.cards.CARD_SETTLEMENT

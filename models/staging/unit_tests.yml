@@ -1,0 +1,11 @@
+unit_tests:
+  - name: latest_transaction_wins
+    model: stg_transactions
+    given:
+      - input: source('core_banking', 'transactions')
+        rows:
+          - {txn_id: T1, amount: 100, dr_cr: DR, _loaded_at: '2026-01-01'}
+          - {txn_id: T1, amount: 150, dr_cr: DR, _loaded_at: '2026-01-02'}
+    expect:
+      rows:
+        - {txn_id: T1, signed_amount: -150}

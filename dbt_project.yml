@@ -35,3 +35,6 @@ models:
   my_new_project:
     business:
       +materialized: view
+
+vars:
+  late_arriving_days: 3

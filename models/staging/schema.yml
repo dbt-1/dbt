@@ -2,6 +2,6 @@ version: 2
 models:
   - name: stg_transactions
     columns:
-      - name: signed_amount
+      - name: amount
         data_tests:
           - positive_value

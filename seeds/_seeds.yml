@@ -1,0 +1,13 @@
+version: 2
+
+seeds:
+  - name: channels
+    description: Channel grouping.
+    columns:
+      - name: channel
+        data_tests:
+          - unique:
+              config:
+                severity: error
+                warn_if: ">0"
+                error_if: ">100"
